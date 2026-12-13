@@ -1,0 +1,17 @@
+"study","contrast","n_tested","n_sig","n_sig_lfc1","n_num","n_den"
+"PRJNA1179878","canopy_middle_vs_bottom",18664,7581,2234,10,10
+"PRJNA1179878","canopy_R3_vs_R1",19555,6275,1112,15,15
+"PRJNA1179878","canopy_top_vs_bottom",19383,11895,5580,10,10
+"PRJNA1176698","germination_32h_vs_16h_control",18387,5219,3725,3,3
+"PRJNA1176698","germination_48h_vs_16h_control",18547,10861,7179,3,3
+"PRJDB19806","heat_vs_control_all_days",20292,10030,2750,12,12
+"PRJDB19806","heat_vs_control_day1",19487,8791,2021,4,4
+"PRJDB19806","heat_vs_control_day3",19462,7335,3706,4,4
+"PRJDB19806","heat_vs_control_day5",19268,6182,3265,4,4
+"PRJNA1169611","high_humidity_vs_control",21479,9034,3785,12,12
+"PRJNA1176698","propyl_gallate_vs_control",20132,167,131,9,9
+"PRJNA427372","salt_12h_vs_0h",16632,608,608,2,2
+"PRJNA427372","salt_24h_vs_0h",16744,423,423,2,2
+"PRJNA427372","salt_48h_vs_0h",17618,599,576,2,2
+"PRJNA427372","salt_6h_vs_0h",16806,1260,1216,2,2
+"PRJNA427372","salt_78h_vs_0h",17807,1367,1366,2,2

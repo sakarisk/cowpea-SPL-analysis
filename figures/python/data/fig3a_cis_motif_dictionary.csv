@@ -1,0 +1,29 @@
+element,IUPAC_consensus,category
+G-box,CACGTG,light
+GT1-motif,GGTTAA,light
+Box 4,ATTAAT,light
+I-box,GATAAGR,light
+GATA-motif,GATAGG,light
+TCT-motif,TCTTAC,light
+AE-box,AGAAACAA,light
+MRE,AACCTAA,light
+Sp1,GGGCGG,light
+ACE,ACGTGGA,light
+ABRE,ACGTG,hormone
+TGA-element,AACGAC,hormone
+AuxRR-core,GGTCCAT,hormone
+TCA-element,TCAGAAGAGG,hormone
+P-box,CCTTTTG,hormone
+GARE-motif,TCTGTTG,hormone
+TATC-box,TATCCCA,hormone
+CGTCA-motif,CGTCA,hormone
+TGACG-motif,TGACG,hormone
+ERE,ATTTTAAA,hormone
+ARE,AAACCA,stress
+MBS,CAACTG,stress
+LTR,CCGAAA,stress
+TC-rich repeats,ATTCTCTAAC,stress
+HSE,NGAANNTTCN,stress
+W-box,TTGACY,stress
+DRE/CRT core,CCGAC,stress
+RY-element,CATGCATG,development

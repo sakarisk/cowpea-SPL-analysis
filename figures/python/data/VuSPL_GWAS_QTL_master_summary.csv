@@ -1,0 +1,27 @@
+VuSPL,locus,chrom,start,end,cluster,n_studies,best_tier,studies,n_strong
+VuSPL1,Vigun01g071700,Vu01,19563186,19567421,1,0,none,,0
+VuSPL2,Vigun01g122900,Vu01,29964338,29969473,2,2,moderate,Ndeve 2019 (RKN resistance (M. javanica ); Ravelombola 2025 (Unifoliate leaf chlorosis to),0
+VuSPL3,Vigun01g248100,Vu01,41554474,41559527,3,0,none,,0
+VuSPL4,Vigun02g001500,Vu02,954310,960731,4,0,none,,0
+VuSPL5,Vigun02g045500,Vu02,18216883,18222454,5,1,moderate,Mohammed 2025 (Days to maturity (high P)); Mohammed 2025 (Grain yield (high P)),0
+VuSPL6,Vigun02g115700,Vu02,26924035,26925639,6,2,moderate,Akinmade 2025 (100-seed weight); Ravelombola 2023 (Salt: leaf SPAD chlorophyll),0
+VuSPL7,Vigun03g048200,Vu03,3837136,3841609,7,0,none,,0
+VuSPL8,Vigun03g106700,Vu03,9501721,9503969,8,1,strong,Wu 2024 (Dry pod color),1
+VuSPL9,Vigun03g343300,Vu03,54226736,54232467,9,0,none,,0
+VuSPL10,Vigun03g408100,Vu03,61510870,61517168,10,2,strong,Akinmade 2025 (100-seed weight); Wu 2024 (Dry pod color),1
+VuSPL11,Vigun04g069800,Vu04,8076010,8078889,11,1,moderate,Wu 2024 (Plant maturity),0
+VuSPL12,Vigun04g070166,Vu04,8138223,8138977,11,1,moderate,Wu 2024 (Plant maturity),0
+VuSPL13,Vigun04g070300,Vu04,8166396,8169281,11,1,moderate,Wu 2024 (Plant maturity),0
+VuSPL14,Vigun05g149900,Vu05,22054887,22058045,12,0,none,,0
+VuSPL15,Vigun05g150000,Vu05,22185515,22191289,12,0,none,,0
+VuSPL16,Vigun05g190700,Vu05,37091659,37093206,13,1,moderate,Lo 2019 (Seed weight (field 2011)),0
+VuSPL17,Vigun05g213700,Vu05,40471274,40473721,14,3,moderate,Lo 2018 (CPedl5); Lo 2019 (Seed weight (field 2011)); Lo 2019 (Seed weight (meta-analysis)); Wu 2024 (Pod length),0
+VuSPL18,Vigun06g173100,Vu06,29390018,29399012,15,0,none,,0
+VuSPL19,Vigun06g199500,Vu06,31473446,31475604,16,1,moderate,Ravelombola 2023 (Salt: leaf injury score),0
+VuSPL20,Vigun07g027100,Vu07,2474484,2478204,17,2,moderate,Mohammed 2025 (Days to flowering (low P)); Ravelombola 2022 (Salt: Dead plants),0
+VuSPL21,Vigun07g129500,Vu07,23829372,23836958,18,2,moderate,Lo 2018 (CFcol7); Mohammed 2025 (Days to flowering (low P)),0
+VuSPL22,Vigun09g045900,Vu09,4366176,4375895,19,2,moderate,Lo 2018 (CFt9); Mohammed 2025 (Days to flowering (high P)); Mohammed 2025 (Days to maturity (low P)); Mohammed 2025 (Grain yield (high P)),0
+VuSPL23,Vigun09g104600,Vu09,19096421,19100866,20,0,none,,0
+VuSPL24,Vigun10g004400,Vu10,407812,409867,21,2,moderate,Ravelombola 2023 (Salt: relative tolerance ind); Wu 2024 (Pod length),0
+VuSPL25,Vigun10g004500,Vu10,439057,442475,21,2,moderate,Ravelombola 2023 (Salt: relative tolerance ind); Wu 2024 (Pod length),0
+VuSPL26,Vigun11g049700,Vu11,8036211,8037765,22,0,none,,0
